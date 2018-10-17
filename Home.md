@@ -11,7 +11,7 @@ Sabemos que muitos colaboradores não são programadores em tempo integral e div
 
 ## Seja respeitoso
 
-"Tratar os outros da mesma forma que quer ser tratado" é uma forma de respeitar e pedir repeito. Porém veja que o nosso grupo é eclético. Dessa forma "Trate os outros da melhor forma possível pois um tratamento usual para você pode ser hostil para outro".
+"Tratar os outros da mesma forma que quer ser tratado" é uma forma de respeitar e pedir repeito, porém veja que o nosso grupo é eclético. Dessa forma "Trate os outros da melhor forma possível pois um tratamento usual para você pode ser hostil para outro".
 
 ## Seja colaborativo
 
